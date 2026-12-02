@@ -42,15 +42,52 @@
       elevation: 3,905 m
       lat: 46.509
       lng: 10.545
-    - name: Cima Tosa
-      area: Brenta Dolomites, Italy
-      elevation: 3,173 m
-      lat: 46.155
-      lng: 10.875
     - name: Taschachhaus glacier
       area: Pitztal, Austria
       lat: 46.903
       lng: 10.855
+
+- name: Naunspitze
+  area: Kaisergebirge, Tyrol, Austria
+  country: Austria
+  activity: alpine climbing
+  date: Nov 2026
+  year: 2026
+  emoji: 🧗
+  elevation: 1,633 m
+  lat: 47.609
+  lng: 12.243
+  routes:
+    - name: SW-Kante "Für Mattie" (southwest ridge)
+      grade: II+
+
+- name: Kampenwand
+  area: Chiemgau Alps, Bavaria, Germany
+  country: Germany
+  activity: alpine climbing
+  date: Oct 2026
+  year: 2026
+  emoji: 🧗
+  elevation: 1,668 m
+  lat: 47.754
+  lng: 12.357
+  routes:
+    - name: Kampenwand-Überschreitung (traverse)
+      grade: IV+
+
+- name: Cima Tosa
+  area: Brenta Dolomites, Italy
+  country: Italy
+  activity: mountaineering
+  date: Oct 2026
+  year: 2026
+  emoji: 🏔️
+  elevation: 3,173 m
+  lat: 46.155
+  lng: 10.875
+  routes:
+    - name: Via Normale
+      grade: II
 
 - name: Chamonix
   area: France
