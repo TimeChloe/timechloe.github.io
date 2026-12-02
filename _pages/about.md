@@ -20,4 +20,4 @@ My research focuses on **safe physical human-robot interaction**, with interests
 
 I supervise master's and semester theses. If you are interested in these topics, please email me a short introduction with your transcript and CV. Current topics are listed on my [group page](https://www.ce.cit.tum.de/en/cps/members/yue-zhang-msc/).
 
-When I'm not doing research, I'm a big fan of [traveling](/travel/) and [alpinism](/mountains/). I love every moment spent in the mountains, so if you can't find me in the lab, you'll probably find me on a summit somewhere.
+When I'm not doing research, I'm a big fan of [traveling](/travel/) and [alpinism](/mountains/). I love every moment spent in the mountains, so if you can't find me in the lab, you'll probably find me on a summit somewhere. My most recent adventure took me to Greenland, and you can [watch the video here](https://www.bilibili.com/video/BV1n11tzLEZu/).
