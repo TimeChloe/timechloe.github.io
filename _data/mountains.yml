@@ -36,16 +36,6 @@
   emoji: 🥾
   lat: 47.2692
   lng: 11.4041
-  routes:
-    - name: Ortler via the Hintergrat
-      area: South Tyrol, Italy
-      elevation: 3,905 m
-      lat: 46.509
-      lng: 10.545
-    - name: Taschachhaus glacier
-      area: Pitztal, Austria
-      lat: 46.903
-      lng: 10.855
 
 - name: Naunspitze
   area: Kaisergebirge, Tyrol, Austria
@@ -58,7 +48,8 @@
   lat: 47.609
   lng: 12.243
   routes:
-    - name: SW-Kante "Für Mattie" (southwest ridge)
+    - name: SW-Kante "Für Mattie"
+      area: southwest ridge, in snow
       grade: II+
 
 - name: Kampenwand
@@ -88,6 +79,30 @@
   routes:
     - name: Via Normale
       grade: II
+
+- name: Taschachferner
+  area: Taschachhaus, Pitztal, Tyrol, Austria
+  country: Austria
+  activity: glacier mountaineering
+  date: Jul 2026
+  year: 2026
+  emoji: 🧊
+  lat: 46.903
+  lng: 10.855
+
+- name: Ortler
+  area: Ortler Alps, South Tyrol, Italy
+  country: Italy
+  activity: mountaineering
+  date: Jun 2026
+  year: 2026
+  emoji: 🏔️
+  elevation: 3,905 m
+  lat: 46.509
+  lng: 10.545
+  routes:
+    - name: Hintergrat
+      grade: AD
 
 - name: Chamonix
   area: France
