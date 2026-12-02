@@ -4,15 +4,27 @@
 #   name, area, country, activity, date, year, status (visited / planned), emoji,
 #   lat, lng, insight, photos, log
 #
+# Travel-only field:
+#   video:      optional link to a video of the trip (e.g. on Bilibili or YouTube); shows as
+#               "video" in the list and as "Watch the video" on the map pin and the game card
+#
 # Every country in this file and in mountains.yml is shaded on the travel map
 # (planned trips are not counted). Countries you have lived in are in _data/countries.yml.
 
-- name: Iraq
-  country: Iraq
+- name: Albania
+  country: Albania
   activity: upcoming trip
-  date: Nov 2026
+  date: Dec 2026
   year: 2026
   status: planned
+  emoji: 🇦🇱
+  lat: 41.33
+  lng: 19.82
+
+- name: Iraq
+  country: Iraq
+  date: Nov 2026
+  year: 2026
   emoji: 🇮🇶
   lat: 33.31
   lng: 44.36
@@ -26,6 +38,7 @@
   emoji: 🧊
   lat: 66.98
   lng: -52.10
+  video: https://www.bilibili.com/video/BV1n11tzLEZu/
 
 - name: Icelandic Highlands
   area: Iceland

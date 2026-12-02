@@ -75,6 +75,7 @@
         }).join('') + '</div>';
       }
       if (trip.log) html += '<p><a href="' + escapeHtml(trip.log) + '">Read the trip report &rarr;</a></p>';
+      if (trip.video) html += '<p><a href="' + escapeHtml(trip.video) + '" target="_blank" rel="noopener">&#9654; Watch the video</a></p>';
       return html + '</div>';
     }
 
