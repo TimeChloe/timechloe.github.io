@@ -50,7 +50,6 @@
   routes:
     - name: SW-Kante "Für Mattie"
       area: southwest ridge, in snow
-      grade: II+
 
 - name: Kampenwand
   area: Chiemgau Alps, Bavaria, Germany
@@ -64,7 +63,6 @@
   lng: 12.357
   routes:
     - name: Kampenwand-Überschreitung (traverse)
-      grade: IV+
 
 - name: Cima Tosa
   area: Brenta Dolomites, Italy
@@ -78,7 +76,6 @@
   lng: 10.875
   routes:
     - name: Via Normale
-      grade: II
 
 - name: Taschachferner
   area: Taschachhaus, Pitztal, Tyrol, Austria
@@ -102,7 +99,6 @@
   lng: 10.545
   routes:
     - name: Hintergrat
-      grade: AD
 
 - name: Chamonix
   area: France
@@ -120,7 +116,6 @@
     - name: Aiguille d'Entrèves
       area: Mont Blanc massif
       elevation: 3,604 m
-      grade: AD-
 
 - name: Liming
   area: Yunnan, China
