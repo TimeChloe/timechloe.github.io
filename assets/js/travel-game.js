@@ -424,6 +424,7 @@
       }).join('') + '</span>';
     }
     if (t.log) html += '<a class="pg-link" href="' + PK.esc(t.log) + '">Read the trip report &rarr;</a>';
+    if (t.video) html += '<a class="pg-link" href="' + PK.esc(t.video) + '" target="_blank" rel="noopener">&#9654; Watch the video</a>';
     return html + '</li>';
   }
   function openCountry(s, fresh) {
@@ -436,7 +437,7 @@
     var html = '<div class="pg-card-head">' + (s.planned ? '<span class="pg-stamp planned" style="--rot:-6deg"><span class="pg-stamp-flag">' + (flag || '✈') + '</span><span class="pg-stamp-name">soon</span></span>' : stampHtml(s, { big: true, fresh: fresh })) + '<div>' + head + '</div></div>';
     var list = s.trips.concat(s.upcoming);
     if (list.length) html += '<ul class="pg-trips">' + list.map(tripHtml).join('') + '</ul>';
-    var stories = list.some(function (t) { return t.insight || (t.photos && t.photos.length) || t.log; });
+    var stories = list.some(function (t) { return t.insight || (t.photos && t.photos.length) || t.log || t.video; });
     if (!stories && !s.planned) html += '<p class="pg-soon">📸 Photos and stories from here are coming soon.</p>';
     html += '<div class="pg-actions"><button type="button" class="pg-btn" data-close data-autofocus>Keep exploring ▶</button></div>';
     PK.panel(host, html, { onClose: refocus });
